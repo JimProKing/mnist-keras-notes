@@ -1,4 +1,4 @@
-# MNIST, Dense 두 층
+# MNIST, Dense 두 층 · 공책을 코드로 옮기며 고친 자리
 
 흑백 손글씨 숫자를 두 개의 Dense 층으로 분류한 기록이다. 머신러닝 쪽 Hello World로 잡았고, 지표는 정확도다.
 
@@ -6,7 +6,7 @@
 
 작성: Youngchan Lee · GitHub [JimProKing](https://github.com/JimProKing)
 
-## 블로그
+## 블로그에 먼저 쓴 글
 
 2026-11-06 [MNIST](https://blog.naver.com/caramel2516/224467638068)
 
@@ -14,7 +14,7 @@
 
 앞에서 본 기본기: [AI 기본기](https://github.com/JimProKing/ai-basics-notes) · 다음 실습: [Whisper](https://github.com/JimProKing/whisper-local-notes)
 
-## 데이터
+## 데이터: 28×28 손글씨 7만 장
 
 - 28×28, 0~9, 1980년대 NIST에서 온 흑백 손글씨
 - 훈련 60,000장 + 테스트 10,000장
@@ -22,7 +22,7 @@
 - 정확도는 맞게 분류한 비율
 - NumPy는 GPU와 자동미분을 하지 않는다. 학습은 Keras가 맡는다
 
-## 모델
+## 모델: 파라미터 407,050개짜리 두 층
 
 `Sequential`로 층을 두 개 쌓는다.
 
@@ -66,7 +66,7 @@
 
 원문 숫자는 [results/2026-11-10-cpu.md](results/2026-11-10-cpu.md).
 
-## 실행
+## 직접 돌려 보기
 
 ```text
 pip install -r requirements.txt
